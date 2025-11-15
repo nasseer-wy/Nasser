@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Digital comme Moteur du Développement Entrepreneurial au Maroc</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .slide {
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            page-break-after: always;
+        }
+
+        .slide-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            text-align: center;
+            color: white;
+            padding: 80px 60px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            color: white;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 1.8em;
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+        }
+
+        .content {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        li {
+            margin-bottom: 20px;
+            padding-left: 40px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        li:before {
+            content: "●";
+            color: #667eea;
+            font-size: 1.5em;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .icon-suggestion {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 15px 20px;
+            margin-top: 30px;
+            border-radius: 8px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: #667eea;
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .example-card {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        .example-title {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #764ba2;
+        }
+
+        .conclusion-highlight {
+            font-size: 1.4em;
+            text-align: center;
+            color: #667eea;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .slide {
+                box-shadow: none;
+                page-break-after: always;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .slide {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Slide 1: Page de titre -->
+        <div class="slide slide-title">
+            <h1>Le Digital comme Moteur du Développement Entrepreneurial au Maroc</h1>
+            <p class="subtitle">Transformation numérique et opportunités entrepreneuriales</p>
+            <div class="icon-suggestion" style="background: rgba(255,255,255,0.2); border-color: white; color: white; margin-top: 40px;">
+                📱 Icônes suggérées : Smartphone, réseau digital, carte du Maroc connectée
+            </div>
+        </div>
+
+        <!-- Slide 2: Introduction -->
+        <div class="slide">
+            <h2>Introduction</h2>
+            <div class="content">
+                <ul>
+                    <li><strong>Contexte mondial :</strong> La transformation digitale redéfinit les modèles économiques à l'échelle planétaire</li>
+                    <li><strong>Le Maroc en mutation :</strong> Un pays qui embrasse la révolution numérique pour accélérer son développement entrepreneurial</li>
+                    <li><strong>Opportunités majeures :</strong> Le digital ouvre de nouvelles perspectives pour les entrepreneurs marocains</li>
+                    <li><strong>Objectif de cette présentation :</strong> Explorer comment le numérique catalyse l'entrepreneuriat au Maroc</li>
+                </ul>
+                <div class="highlight-box">
+                    <p style="font-size: 1.1em; text-align: center;">
+                        <strong>Le digital n'est plus une option, c'est un impératif stratégique pour la compétitivité entrepreneuriale</strong>
+                    </p>
+                </div>
+                <div class="icon-suggestion">
+                    🎯 Icônes suggérées : Globe connecté, graphique de croissance, innovation
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Digitalisation des démarches -->
+        <div class="slide">
+            <h2>Digitalisation des Démarches Entrepreneuriales au Maroc</h2>
+            <div class="content">
+                <ul>
+                    <li><strong>Plateforme « Idarati » :</strong> Simplification des procédures administratives en ligne (création d'entreprise, autorisations)</li>
+                    <li><strong>Registre de Commerce Électronique :</strong> Immatriculation dématérialisée en quelques clics</li>
+                    <li><strong>Signature électronique :</strong> Validation juridique des documents sans déplacement physique</li>
+                    <li><strong>Déclarations fiscales en ligne :</strong> SIMPL permettant la gestion fiscale digitalisée</li>
+                    <li><strong>Gain de temps et d'efficacité :</strong> Réduction significative des délais de création d'entreprise</li>
+                </ul>
+                <div class="stat-box">
+                    <div class="stat-number">48h</div>
+                    <div>Temps moyen pour créer une entreprise au Maroc grâce au digital</div>
+                </div>
+                <div class="icon-suggestion">
+                    📋 Icônes suggérées : Documents numériques, horloge (gain de temps), check-list digitale
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Marketing Digital -->
+        <div class="slide">
+            <h2>Le Marketing Digital comme Moteur de Visibilité</h2>
+            <div class="content">
+                <div class="two-column">
+                    <div>
+                        <h3>Outils clés</h3>
+                        <ul>
+                            <li><strong>Réseaux sociaux :</strong> Facebook, Instagram, LinkedIn pour toucher les audiences cibles</li>
+                            <li><strong>SEO & SEA :</strong> Optimisation de la visibilité sur les moteurs de recherche</li>
+                            <li><strong>Content Marketing :</strong> Création de contenu engageant et pertinent</li>
+                            <li><strong>Email Marketing :</strong> Communication directe et personnalisée</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Avantages</h3>
+                        <ul>
+                            <li>Coûts réduits comparé au marketing traditionnel</li>
+                            <li>Ciblage précis des audiences</li>
+                            <li>Mesure ROI en temps réel</li>
+                            <li>Portée nationale et internationale</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p><strong>Impact :</strong> Les PME marocaines utilisant le marketing digital augmentent leur chiffre d'affaires de 30% en moyenne</p>
+                </div>
+                <div class="icon-suggestion">
+                    📱 Icônes suggérées : Mégaphone digital, graphiques d'analyse, engagement social media
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: E-commerce -->
+        <div class="slide">
+            <h2>L'Essor du E-commerce au Maroc</h2>
+            <div class="content">
+                <ul>
+                    <li><strong>Croissance exponentielle :</strong> Le marché du e-commerce marocain connaît une expansion rapide (30% de croissance annuelle)</li>
+                    <li><strong>Plateformes locales :</strong> Jumia, Avito, Hmizate facilitent l'accès au commerce en ligne</li>
+                    <li><strong>Solutions de paiement :</strong> CMI, PayZone, cash on delivery sécurisent les transactions</li>
+                    <li><strong>Logistique améliorée :</strong> Développement des services de livraison (Amana, CTM, etc.)</li>
+                    <li><strong>Démocratisation :</strong> Entrepreneurs sans boutique physique peuvent vendre à l'échelle nationale</li>
+                    <li><strong>Export digital :</strong> Ouverture vers les marchés africains et européens</li>
+                </ul>
+                <div class="stat-box">
+                    <div class="stat-number">1,5 Md DH</div>
+                    <div>Valeur du marché e-commerce au Maroc en 2024</div>
+                </div>
+                <div class="icon-suggestion">
+                    🛒 Icônes suggérées : Panier d'achat, carte de crédit, livraison, mobile shopping
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: E-learning -->
+        <div class="slide">
+            <h2>L'Apport du E-learning dans le Développement des Compétences</h2>
+            <div class="content">
+                <ul>
+                    <li><strong>Accessibilité de la formation :</strong> Apprentissage à distance, flexible et adapté aux contraintes des entrepreneurs</li>
+                    <li><strong>Plateformes internationales :</strong> Coursera, Udemy, LinkedIn Learning accessibles aux Marocains</li>
+                    <li><strong>Initiatives locales :</strong> 9antra Academy, Achamel, ReDi School Maroc</li>
+                    <li><strong>Domaines couverts :</strong> Marketing digital, programmation, gestion d'entreprise, design</li>
+                    <li><strong>Coût réduit :</strong> Formation de qualité à prix abordable, voire gratuite</li>
+                    <li><strong>Certifications reconnues :</strong> Validation des compétences pour crédibiliser les profils</li>
+                    <li><strong>Montée en compétence continue :</strong> Auto-formation permanente pour rester compétitif</li>
+                </ul>
+                <div class="icon-suggestion">
+                    🎓 Icônes suggérées : Ordinateur portable avec graduation, cerveau/apprentissage, certificat
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Outils de gestion -->
+        <div class="slide">
+            <h2>Les Outils Numériques de Gestion des Entreprises</h2>
+            <div class="content">
+                <h3>Outils de gestion financière</h3>
+                <ul>
+                    <li><strong>Comptabilité :</strong> Sage, Odoo, WaveApps pour la gestion comptable simplifiée</li>
+                    <li><strong>Facturation :</strong> Solutions cloud pour éditer et suivre les factures</li>
+                </ul>
+
+                <h3>Outils de gestion de projet et collaboration</h3>
+                <ul>
+                    <li><strong>Trello, Asana, Monday.com :</strong> Organisation et suivi des tâches en équipe</li>
+                    <li><strong>Slack, Microsoft Teams :</strong> Communication interne fluide</li>
+                </ul>
+
+                <h3>CRM (Customer Relationship Management)</h3>
+                <ul>
+                    <li><strong>HubSpot, Zoho CRM :</strong> Gestion de la relation client optimisée</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <p><strong>Résultat :</strong> Automatisation des processus, gain de productivité de 40%, meilleure prise de décision basée sur les données</p>
+                </div>
+                <div class="icon-suggestion">
+                    ⚙️ Icônes suggérées : Dashboard, engrenages connectés, cloud computing
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Exemples de réussite -->
+        <div class="slide">
+            <h2>Exemples Marocains de Réussite Digitale</h2>
+            <div class="content">
+                <div class="example-card">
+                    <div class="example-title">🚗 CoinAfrique / Avito Maroc</div>
+                    <p>Plateforme de petites annonces devenue leader régional grâce à une stratégie 100% digitale</p>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-title">🍔 Glovo Maroc</div>
+                    <p>Service de livraison qui a révolutionné le secteur de la restauration via une application mobile</p>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-title">🏨 Hmizate</div>
+                    <p>Marketplace marocaine qui digitalise le commerce et soutient les PME locales</p>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-title">💳 Mamo (ex-PayMe)</div>
+                    <p>Fintech marocaine facilitant les paiements digitaux pour les commerçants</p>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-title">🎓 9antra Academy</div>
+                    <p>Plateforme e-learning marocaine formant des milliers de professionnels aux métiers du digital</p>
+                </div>
+
+                <div class="icon-suggestion">
+                    🏆 Icônes suggérées : Trophée, étoiles de succès, fusée (croissance)
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Défis -->
+        <div class="slide">
+            <h2>Les Défis du Digital au Maroc</h2>
+            <div class="content">
+                <div class="two-column">
+                    <div>
+                        <h3>Défis infrastructurels</h3>
+                        <ul>
+                            <li>Couverture internet inégale entre zones urbaines et rurales</li>
+                            <li>Coût de la connexion encore élevé</li>
+                            <li>Qualité de service variable</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Défis humains</h3>
+                        <ul>
+                            <li>Fracture numérique générationnelle</li>
+                            <li>Manque de compétences digitales</li>
+                            <li>Résistance au changement</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 30px;">Autres défis majeurs</h3>
+                <ul>
+                    <li><strong>Confiance limitée :</strong> Méfiance envers les paiements en ligne et la sécurité des données</li>
+                    <li><strong>Cadre réglementaire :</strong> Législation en cours d'adaptation aux nouvelles réalités digitales</li>
+                    <li><strong>Financement :</strong> Accès limité au capital pour les startups digitales</li>
+                    <li><strong>Cybersécurité :</strong> Besoin de renforcer la protection des données et des transactions</li>
+                </ul>
+
+                <div class="icon-suggestion">
+                    ⚠️ Icônes suggérées : Obstacles, balance (équilibre), cadenas (sécurité)
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Conclusion -->
+        <div class="slide">
+            <h2>Conclusion</h2>
+            <div class="content">
+                <ul>
+                    <li><strong>Transformation profonde :</strong> Le digital révolutionne l'écosystème entrepreneurial marocain</li>
+                    <li><strong>Opportunités multiples :</strong> Simplification administrative, visibilité accrue, nouveaux marchés, formation accessible</li>
+                    <li><strong>Exemples inspirants :</strong> Des success stories marocaines démontrent le potentiel du digital</li>
+                    <li><strong>Défis à relever :</strong> Infrastructure, compétences, confiance et réglementation nécessitent des efforts continus</li>
+                    <li><strong>Vision d'avenir :</strong> Le Maroc a les atouts pour devenir un hub digital régional</li>
+                </ul>
+
+                <div class="conclusion-highlight">
+                    « Le digital n'est pas seulement un outil, c'est un catalyseur de croissance et d'innovation pour l'entrepreneuriat marocain »
+                </div>
+
+                <div class="highlight-box">
+                    <p style="text-align: center; font-size: 1.2em;">
+                        <strong>Recommandation :</strong> Accompagnement continu des entrepreneurs, investissement dans les infrastructures digitales et la formation pour maximiser l'impact du numérique sur l'économie nationale.
+                    </p>
+                </div>
+
+                <div class="icon-suggestion">
+                    🚀 Icônes suggérées : Fusée, ampoule (innovation), poignée de main (collaboration)
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
